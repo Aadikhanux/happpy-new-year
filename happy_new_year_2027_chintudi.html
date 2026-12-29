@@ -1,0 +1,2022 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027, Chintudi ♾️</title>
+
+  <!-- Google Fonts: Playfair Display, Poppins, Caveat -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Poppins"', 'system-ui', '-apple-system', 'sans-serif'],
+            hand: ['"Caveat"', 'cursive'],
+          },
+          colors: {
+            midnight: {
+              950: '#060a18',
+              900: '#0b1126',
+              800: '#101733',
+            },
+            gold: {
+              200: '#fde68a',
+              300: '#f5d076',
+              400: '#e5b84b',
+              500: '#d4a340',
+            },
+            rosegold: {
+              300: '#e8a8b4',
+              400: '#d98c9b',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Deep Royal Midnight Gradient with Warm Metallic Gold & Soft Rose-Gold Ambient Glows */
+    body {
+      background:
+        radial-gradient(circle at 18% 14%, rgba(232, 168, 180, 0.14), transparent 44%),
+        radial-gradient(circle at 84% 80%, rgba(245, 208, 118, 0.12), transparent 48%),
+        linear-gradient(160deg, #060a18 0%, #0b1126 52%, #101733 100%);
+      background-attachment: fixed;
+      color: #f8fafc;
+      font-family: 'Poppins', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Frosted Glassmorphism Cards */
+    .glass-card {
+      background: rgba(11, 17, 38, 0.68);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(245, 208, 118, 0.24);
+      box-shadow:
+        0 14px 36px rgba(0, 0, 0, 0.48),
+        0 0 24px rgba(232, 168, 180, 0.08),
+        inset 0 1px 0 rgba(245, 208, 118, 0.16);
+    }
+
+    /* Warm Metallic Gold Glow */
+    .gold-glow-text {
+      text-shadow:
+        0 0 18px rgba(245, 208, 118, 0.5),
+        0 0 36px rgba(232, 168, 180, 0.25);
+    }
+
+    .gold-glow-box {
+      box-shadow:
+        0 0 28px rgba(245, 208, 118, 0.2),
+        0 0 42px rgba(232, 168, 180, 0.12),
+        0 12px 30px rgba(0, 0, 0, 0.45);
+    }
+
+    /* Shimmering Golden CTA Button */
+    .btn-shimmer {
+      background: linear-gradient(110deg, #d4a340 0%, #f5d076 42%, #fff3c4 50%, #e8a8b4 58%, #d4a340 100%);
+      background-size: 230% auto;
+      color: #060a18;
+      animation: shimmer 3.6s linear infinite;
+      box-shadow: 0 0 24px rgba(245, 208, 118, 0.42), 0 0 14px rgba(232, 168, 180, 0.25);
+      transition: transform 0.22s ease, box-shadow 0.22s ease;
+    }
+    .btn-shimmer:hover,
+    .btn-shimmer:active {
+      transform: scale(1.03);
+      box-shadow: 0 0 34px rgba(245, 208, 118, 0.65), 0 0 22px rgba(232, 168, 180, 0.4);
+    }
+    @keyframes shimmer {
+      0% { background-position: 0% center; }
+      100% { background-position: 230% center; }
+    }
+
+    /* Animated 4-Bar Golden Audio Equalizer */
+    .eq-bars {
+      display: inline-flex;
+      align-items: flex-end;
+      gap: 2.5px;
+      height: 16px;
+      width: 20px;
+    }
+    .eq-bar {
+      width: 3px;
+      border-radius: 9999px;
+      background: linear-gradient(to top, #d4a340, #f5d076, #e8a8b4);
+      height: 4px;
+      transition: height 0.2s ease;
+    }
+    .eq-bars.playing .eq-bar:nth-child(1) {
+      animation: eqBounce 0.72s ease-in-out infinite alternate;
+    }
+    .eq-bars.playing .eq-bar:nth-child(2) {
+      animation: eqBounce 0.54s ease-in-out 0.16s infinite alternate;
+    }
+    .eq-bars.playing .eq-bar:nth-child(3) {
+      animation: eqBounce 0.86s ease-in-out 0.3s infinite alternate;
+    }
+    .eq-bars.playing .eq-bar:nth-child(4) {
+      animation: eqBounce 0.64s ease-in-out 0.44s infinite alternate;
+    }
+    @keyframes eqBounce {
+      0% { height: 4px; }
+      100% { height: 16px; }
+    }
+
+    /* Pulsing Infinity Symbol */
+    @keyframes pulseGlow {
+      0%, 100% { transform: scale(1); filter: drop-shadow(0 0 8px rgba(245, 208, 118, 0.6)); }
+      50% { transform: scale(1.16); filter: drop-shadow(0 0 18px rgba(232, 168, 180, 0.95)); }
+    }
+    .animate-infinity {
+      animation: pulseGlow 2.6s ease-in-out infinite;
+    }
+
+    /* Gentle Float */
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-7px); }
+    }
+    .animate-float {
+      animation: floatSlow 3.8s ease-in-out infinite;
+    }
+
+    /* 3D Flip Cards */
+    .flip-perspective {
+      perspective: 1100px;
+    }
+    .flip-inner {
+      position: relative;
+      width: 100%;
+      min-height: 245px;
+      transition: transform 0.72s cubic-bezier(0.4, 0.2, 0.2, 1);
+      transform-style: preserve-3d;
+      cursor: pointer;
+    }
+    .flip-card.flipped .flip-inner {
+      transform: rotateY(180deg);
+    }
+    .flip-front,
+    .flip-back {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+      text-align: center;
+    }
+    .flip-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(145deg, rgba(245, 208, 118, 0.16), rgba(232, 168, 180, 0.14), rgba(11, 17, 38, 0.96));
+      border: 1px solid rgba(245, 208, 118, 0.52);
+      box-shadow: 0 0 26px rgba(245, 208, 118, 0.22);
+    }
+
+    /* Vintage Washi-Taped Polaroid Cards */
+    .polaroid-card {
+      position: relative;
+      background: #fdfaf5;
+      color: #1e293b;
+      padding: 0.75rem 0.75rem 1.35rem 0.75rem;
+      border-radius: 0.35rem;
+      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.54), 0 0 22px rgba(245, 208, 118, 0.08);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+      cursor: pointer;
+    }
+    .polaroid-card::before {
+      content: "";
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-2deg);
+      width: 78px;
+      height: 24px;
+      background: linear-gradient(135deg, rgba(245, 208, 118, 0.54), rgba(232, 168, 180, 0.48));
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      backdrop-filter: blur(2px);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+      z-index: 10;
+      pointer-events: none;
+    }
+    .polaroid-tilt-0 { transform: rotate(-2.4deg); }
+    .polaroid-tilt-1 { transform: rotate(1.8deg); }
+    .polaroid-tilt-2 { transform: rotate(-1.7deg); }
+
+    .polaroid-card:hover {
+      transform: rotate(0deg) scale(1.03) !important;
+      z-index: 20;
+      box-shadow:
+        0 0 32px rgba(245, 208, 118, 0.42),
+        0 0 18px rgba(232, 168, 180, 0.34),
+        0 22px 44px rgba(0, 0, 0, 0.65);
+    }
+
+    /* Modal Pop Animation */
+    @keyframes popIn {
+      0% { transform: scale(0.88); opacity: 0; }
+      70% { transform: scale(1.02); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+    .pop-in {
+      animation: popIn 0.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Bucket List Checked State + Golden Sparkle */
+    .promise-item.checked {
+      border-color: rgba(245, 208, 118, 0.85);
+      background: linear-gradient(135deg, rgba(245, 208, 118, 0.16), rgba(232, 168, 180, 0.12));
+      box-shadow: 0 0 20px rgba(245, 208, 118, 0.22);
+    }
+    @keyframes sparklePop {
+      0% { transform: scale(0.8); }
+      50% { transform: scale(1.28); }
+      100% { transform: scale(1); }
+    }
+    .promise-item.checked .promise-check {
+      animation: sparklePop 0.35s ease;
+    }
+
+    /* Hide studio-only controls in exported standalone HTML */
+    body.is-exported .studio-only {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="min-h-screen relative selection:bg-gold-300 selection:text-midnight-950">
+
+  <!-- Embedded Media & Export State JSON (Safely updated on Download) -->
+  <script id="embedded-media-data" type="application/json">{"isExported":false,"songDataUrl":"","songFileName":"","songStartTime":0,"photos":["https://res.cloudinary.com/sitqyj0b/image/upload/v1798543110/faizal_boss.jpg","https://res.cloudinary.com/sitqyj0b/image/upload/v1798543109/faizal_boss_2.jpg","https://res.cloudinary.com/sitqyj0b/image/upload/v1798543131/faizal_boss_3.jpg"]}</script>
+
+  <!-- Background Canvases: Twinkling Starfield & Fireworks -->
+  <canvas id="starfield-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-0"></canvas>
+  <canvas id="fireworks-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-40"></canvas>
+
+  <!-- Maahi Ve Audio Element -->
+  <audio id="bg-music" loop preload="auto"></audio>
+
+  <!-- Hidden File Inputs -->
+  <input id="photo-file-input" type="file" accept="image/*" class="hidden" />
+  <input id="song-file-input" type="file" accept="audio/*" class="hidden" />
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING NOW PLAYING PILL (Bottom-Right)                              -->
+  <!-- ===================================================================== -->
+  <div
+    id="now-playing-pill"
+    class="fixed bottom-4 right-4 z-40 hidden items-center gap-2.5 pl-3 pr-2 py-2 rounded-full glass-card border-gold-300/45 shadow-xl max-w-[195px] sm:max-w-[245px]"
+  >
+    <div id="eq-bars" class="eq-bars shrink-0" aria-hidden="true">
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+      <span class="eq-bar"></span>
+    </div>
+    <div class="min-w-0 flex-1 leading-tight">
+      <p id="np-title" class="text-[11px] sm:text-xs font-semibold text-gold-300 truncate">Midnight Melody</p>
+      <p id="np-status" class="text-[10px] text-rosegold-300/90 truncate">Playing</p>
+    </div>
+    <button
+      id="np-toggle-btn"
+      type="button"
+      aria-label="Play or Pause Music"
+      class="w-8 h-8 shrink-0 rounded-full bg-gold-300/20 border border-gold-300/50 text-gold-200 flex items-center justify-center text-xs hover:bg-gold-300/35 transition active:scale-95 cursor-pointer"
+    >
+      ⏸
+    </button>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- FLOATING STUDIO BUTTON (Bottom-Left — Hidden when Exported)           -->
+  <!-- ===================================================================== -->
+  <button
+    id="studio-fab"
+    type="button"
+    aria-label="Open Photos, Song and Export Studio"
+    class="studio-only fixed bottom-4 left-4 z-40 hidden items-center gap-1.5 px-3.5 py-2.5 rounded-full glass-card border-gold-300/50 text-[11px] sm:text-xs font-medium text-gold-200 hover:border-gold-300 hover:bg-midnight-800/90 transition active:scale-95 cursor-pointer shadow-lg max-w-[48vw] truncate"
+  >
+    <span class="truncate">📷 Photos, 🎵 Song &amp; Export</span>
+  </button>
+
+  <!-- Toast Notification Banner (No alert() used anywhere) -->
+  <div
+    id="toast-banner"
+    class="fixed bottom-16 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-2.5 rounded-full glass-card border-gold-300/60 text-xs sm:text-sm text-gold-200 shadow-xl text-center max-w-[90vw]"
+  ></div>
+
+  <!-- ===================================================================== -->
+  <!-- 1. MIDNIGHT REVEAL SPLASH SCREEN                                      -->
+  <!-- ===================================================================== -->
+  <div
+    id="splash-screen"
+    class="fixed inset-0 z-50 flex flex-col items-center justify-center px-6 text-center bg-gradient-to-b from-[#060a18]/95 via-[#0b1126]/95 to-[#101733]/95 backdrop-blur-md transition-opacity duration-700"
+  >
+    <div class="animate-float mb-5">
+      <span class="inline-flex items-center gap-2 px-5 py-1.5 rounded-full border border-gold-300/45 bg-gold-300/10 text-gold-300 font-serif text-lg tracking-[0.22em] gold-glow-text">
+        2027 ✨
+      </span>
+    </div>
+
+    <h1 class="font-serif text-4xl sm:text-6xl font-bold text-white gold-glow-text mb-3 leading-tight">
+      Happy New Year 2027
+    </h1>
+
+    <p class="text-rosegold-300 text-base sm:text-lg max-w-md mb-9 leading-relaxed font-light">
+      For Chetna — My Favorite Chintudi ✨
+    </p>
+
+    <button
+      id="enter-btn"
+      type="button"
+      class="btn-shimmer px-8 py-4 rounded-full font-semibold text-sm sm:text-base tracking-wide cursor-pointer"
+    >
+      Tap to Enter 2027 ♾️
+    </button>
+
+    <p class="text-xs text-slate-300/85 mt-5">
+      Best experienced with sound on 🎵
+    </p>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN CONTENT WRAPPER                                                  -->
+  <!-- ===================================================================== -->
+  <main id="main-content" class="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 pb-28 pt-12 sm:pt-16">
+
+    <!-- =================================================================== -->
+    <!-- 2. LIVE TICKING "STILL COUNTING ♾️" FRIENDSHIP COUNTER              -->
+    <!-- =================================================================== -->
+    <section class="mb-20 text-center">
+      <div class="glass-card rounded-3xl p-6 sm:p-9 gold-glow-box border-gold-300/35">
+        <p class="text-xs uppercase tracking-[0.26em] text-rosegold-300 mb-2">Still Counting ♾️</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white gold-glow-text mb-1.5">
+          Every Second With You ✨
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-300/90 mb-7 font-light">
+          Started March 2024 → Still going ♾️
+        </p>
+
+        <!-- 5 Glowing Gold Glass Tiles -->
+        <div class="grid grid-cols-5 gap-2 sm:gap-3.5 max-w-xl mx-auto mb-7">
+          <div class="rounded-2xl bg-midnight-950/65 border border-gold-300/30 py-3 sm:py-4 px-1">
+            <div id="cnt-years" class="font-serif text-2xl sm:text-4xl font-bold text-gold-300 gold-glow-text">2</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-wider text-slate-300 mt-1">Years</div>
+          </div>
+          <div class="rounded-2xl bg-midnight-950/65 border border-gold-300/30 py-3 sm:py-4 px-1">
+            <div id="cnt-days" class="font-serif text-2xl sm:text-4xl font-bold text-gold-300 gold-glow-text">0</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-wider text-slate-300 mt-1">Days</div>
+          </div>
+          <div class="rounded-2xl bg-midnight-950/65 border border-gold-300/30 py-3 sm:py-4 px-1">
+            <div id="cnt-hours" class="font-serif text-2xl sm:text-4xl font-bold text-gold-300 gold-glow-text">00</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-wider text-slate-300 mt-1">Hours</div>
+          </div>
+          <div class="rounded-2xl bg-midnight-950/65 border border-gold-300/30 py-3 sm:py-4 px-1">
+            <div id="cnt-minutes" class="font-serif text-2xl sm:text-4xl font-bold text-gold-300 gold-glow-text">00</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-wider text-slate-300 mt-1">Mins</div>
+          </div>
+          <div class="rounded-2xl bg-midnight-950/65 border border-gold-300/30 py-3 sm:py-4 px-1">
+            <div id="cnt-seconds" class="font-serif text-2xl sm:text-4xl font-bold text-rosegold-300 gold-glow-text">00</div>
+            <div class="text-[10px] sm:text-xs uppercase tracking-wider text-slate-300 mt-1">Secs</div>
+          </div>
+        </div>
+
+        <!-- Secret Easter Egg Pulsing Infinity Badge -->
+        <button
+          id="easter-egg-btn"
+          type="button"
+          class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gold-300/10 border border-gold-300/45 text-gold-200 hover:bg-gold-300/20 transition cursor-pointer"
+        >
+          <span class="text-xl animate-infinity inline-block">♾️</span>
+          <span class="text-xs sm:text-sm font-medium tracking-wide">Tap the ♾️ for a quiet note</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 3. GLOWING SCROLL-LIT 8-MILESTONE TIMELINE ("Our Story So Far")     -->
+    <!-- =================================================================== -->
+    <section id="timeline-section" class="mb-20">
+      <div class="text-center mb-12">
+        <p class="text-xs uppercase tracking-[0.25em] text-rosegold-300 mb-2">Every Chapter</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white gold-glow-text">
+          Our Story So Far ✨
+        </h2>
+      </div>
+
+      <div id="timeline-container" class="relative pl-8 sm:pl-12">
+        <!-- Background Track -->
+        <div class="absolute left-3 sm:left-5 top-2 bottom-2 w-1 bg-slate-700/50 rounded-full"></div>
+        <!-- Glowing Golden Progress Line -->
+        <div
+          id="timeline-progress"
+          class="absolute left-3 sm:left-5 top-2 w-1 bg-gradient-to-b from-gold-300 via-rosegold-300 to-gold-500 rounded-full shadow-[0_0_16px_rgba(245,208,118,0.85)] transition-all duration-150"
+          style="height: 15%;"
+        ></div>
+
+        <div class="space-y-7">
+          <!-- Milestone 1 -->
+          <div class="relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-4 h-4 rounded-full bg-gold-300 ring-4 ring-midnight-900 shadow-[0_0_14px_#f5d076]"></span>
+            <div class="glass-card rounded-2xl p-5 sm:p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-gold-300">March 2024</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1 mb-2">
+                The LTH Ignore &amp; GT Hello 😊
+              </h3>
+              <p class="text-sm text-slate-200/90 leading-relaxed font-light">
+                From walking right past each other at LTH to actually meeting at GT—funny how the most unexpected beginnings quietly turn into the warmest bonds of our lives.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 2 -->
+          <div class="relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-4 h-4 rounded-full bg-gold-300 ring-4 ring-midnight-900 shadow-[0_0_14px_#f5d076]"></span>
+            
+            <div class="glass-card rounded-2xl p-5 sm:p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-gold-300">2nd Semester</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1 mb-2">
+                Samarth Tea Stall &amp; Chai Pe Charcha ☕
+              </h3>
+              <p class="text-sm text-slate-200/90 leading-relaxed font-light">
+                Quick hellos turned into endless conversations over warm cups of chai—and right there at Samarth Tea Stall, we clicked our very first photo together.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 3 (ONLY mention of 15th August birthday & heavy rain) -->
+          <div class="relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-4 h-4 rounded-full bg-gold-300 ring-4 ring-midnight-900 shadow-[0_0_14px_#f5d076]"></span>
+            <div class="glass-card rounded-2xl p-5 sm:p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-gold-300">15th August</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1 mb-2">
+                Her Birthday &amp; The Heavy Rain 🌧️🎂
+              </h3>
+              <p class="text-sm text-slate-200/90 leading-relaxed font-light">
+                Heavy rain pouring all day, waiting just to wish you in person, and your sweet birthday treat. Some days stay glowing in memory long after the skies clear.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 4 -->
+          <div class="relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-4 h-4 rounded-full bg-rosegold-300 ring-4 ring-midnight-900 shadow-[0_0_14px_#e8a8b4]"></span>
+            <div class="glass-card rounded-2xl p-5 sm:p-6 border-rosegold-300/35">
+              <span class="text-xs font-semibold uppercase tracking-widest text-rosegold-300">Through Thick &amp; Thin</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1 mb-2">
+                My Quiet Strength 🤍
+              </h3>
+              <p class="text-sm text-slate-200/95 leading-relaxed font-light">
+                Little fights never lasted between us—and during my tough sem-back phase, when I needed support most, you stood right beside me mentally and helped me breathe again.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 5 (Replaced title — zero mention of "daily routine") -->
+          <div class="relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-4 h-4 rounded-full bg-gold-300 ring-4 ring-midnight-900 shadow-[0_0_14px_#f5d076]"></span>
+            <div class="glass-card rounded-2xl p-5 sm:p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-gold-300">Sweet Escapes</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1 mb-2">
+                Sardarpura Ravdne &amp; Sweet Escapes 🛵🍫
+              </h3>
+              <p class="text-sm text-slate-200/90 leading-relaxed font-light">
+                Spontaneous scooty rides, Sardarpura rounds, sharing brownie tubs while laughing and promising <em>"ab se pakka healthy khayenge"</em>, and late-evening talks that turned ordinary days into magic.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 6 -->
+          <div class="relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-4 h-4 rounded-full bg-gold-300 ring-4 ring-midnight-900 shadow-[0_0_14px_#f5d076]"></span>
+            <div class="glass-card rounded-2xl p-5 sm:p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-gold-300">Pure Joy</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1 mb-2">
+                Nok-Jhok, Roasting &amp; Warmth ✨
+              </h3>
+              <p class="text-sm text-slate-200/90 leading-relaxed font-light">
+                Your playful scoldings, roasting me nonstop, and all our unfiltered masti-majak—even your cute little anger carries a warmth I quietly adore.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 7 -->
+          <div class="relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-4 h-4 rounded-full bg-gold-300 ring-4 ring-midnight-900 shadow-[0_0_14px_#f5d076]"></span>
+            <div class="glass-card rounded-2xl p-5 sm:p-6">
+              <span class="text-xs font-semibold uppercase tracking-widest text-gold-300">Unforgettable Evening</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-white mt-1 mb-2">
+                The Golden Sunset Trek 🌅
+              </h3>
+              <p class="text-sm text-slate-200/90 leading-relaxed font-light">
+                Climbing above the city together and sitting under a glowing golden-orange sky—one of those rare, peaceful evenings you wish you could freeze in time forever.
+              </p>
+            </div>
+          </div>
+
+          <!-- Milestone 8 -->
+          <div class="relative">
+            <span class="absolute -left-[29px] sm:-left-[37px] top-5 w-4 h-4 rounded-full bg-rosegold-300 ring-4 ring-midnight-900 shadow-[0_0_20px_#e8a8b4]"></span>
+            <div class="glass-card rounded-2xl p-5 sm:p-6 border-rosegold-300/50">
+              <span class="text-xs font-semibold uppercase tracking-widest text-rosegold-300">Entering 2027</span>
+              <h3 class="font-serif text-xl sm:text-2xl font-bold text-gold-300 mt-1 mb-2">
+                Precious Months Ahead 🌙♾️
+              </h3>
+              <p class="text-sm text-slate-200/95 leading-relaxed font-light">
+                Only a few months left until 7th sem finishes and your next big chapter begins—so I'm promising to treasure every laugh, every ride, and every moment while you're right here.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 4. INTERACTIVE 3D TAP-TO-FLIP "OPEN WHEN..." CARDS                  -->
+    <!-- =================================================================== -->
+    <section class="mb-20">
+      <div class="text-center mb-10">
+        <p class="text-xs uppercase tracking-[0.25em] text-rosegold-300 mb-2">Little Notes For Chintudi</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white gold-glow-text mb-2">
+          Open When... 💌
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-400">Tap any card to flip it over ✨</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+        <!-- Card 1 -->
+        <div class="flip-perspective flip-card" role="button" tabindex="0" aria-label="Open when you need a smile">
+          <div class="flip-inner">
+            <div class="flip-front glass-card">
+              <span class="text-3xl mb-3">🌸</span>
+              <h3 class="font-serif text-xl font-bold text-gold-300 mb-1">
+                Open when you need a smile
+              </h3>
+              <span class="text-[11px] uppercase tracking-widest text-slate-300/80 mt-2">Tap to flip ✨</span>
+            </div>
+            <div class="flip-back">
+              <p class="text-sm text-slate-100 leading-relaxed font-light">
+                You have no idea how effortlessly you light up ordinary days just by being yourself. One genuine laugh from you is enough to turn the whole evening golden.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="flip-perspective flip-card" role="button" tabindex="0" aria-label="Open when you're about to scold me">
+          <div class="flip-inner">
+            <div class="flip-front glass-card">
+              <span class="text-3xl mb-3">😄</span>
+              <h3 class="font-serif text-xl font-bold text-gold-300 mb-1">
+                Open when you're about to scold me
+              </h3>
+              <span class="text-[11px] uppercase tracking-widest text-slate-300/80 mt-2">Tap to flip ✨</span>
+            </div>
+            <div class="flip-back">
+              <p class="text-sm text-slate-100 leading-relaxed font-light">
+                Go ahead, roast me all you want—I'm already smiling. Honestly, our nok-jhok and your cute scoldings are my favorite kind of chaos, and I wouldn't trade them for anything.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="flip-perspective flip-card" role="button" tabindex="0" aria-label="Open when you doubt yourself">
+          <div class="flip-inner">
+            <div class="flip-front glass-card">
+              <span class="text-3xl mb-3">🤍</span>
+              <h3 class="font-serif text-xl font-bold text-gold-300 mb-1">
+                Open when you doubt yourself
+              </h3>
+              <span class="text-[11px] uppercase tracking-widest text-slate-300/80 mt-2">Tap to flip ✨</span>
+            </div>
+            <div class="flip-back">
+              <p class="text-sm text-slate-100 leading-relaxed font-light">
+                Pause for a second and see yourself the way I see you—strong, radiant, kind-hearted, and truly irreplaceable. You're going to shine wherever life takes you, Chintudi.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="flip-perspective flip-card" role="button" tabindex="0" aria-label="A few lines just for you">
+          <div class="flip-inner">
+            <div class="flip-front glass-card">
+              <span class="text-3xl mb-3">✨</span>
+              <h3 class="font-serif text-xl font-bold text-gold-300 mb-1">
+                A few lines just for you
+              </h3>
+              <span class="text-[11px] uppercase tracking-widest text-slate-300/80 mt-2">Tap to flip ✨</span>
+            </div>
+            <div class="flip-back">
+              <p class="text-sm text-gold-200 leading-relaxed italic font-serif">
+                "Kuch dosti waqt ki mohtaaj nahi hoti,<br />
+                Har mulakaat mein wahi apnapan rehta hai,<br />
+                Saal badal jaayein ya raaste alag ho jaayein,<br />
+                Tumhari hansi ka noor dil mein hamesha rehta hai. 🌙"
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 5. VINTAGE WASHI-TAPED POLAROID MEMORY WALL                         -->
+    <!-- =================================================================== -->
+    <section class="mb-20">
+      <div class="text-center mb-12">
+        <p class="text-xs uppercase tracking-[0.25em] text-rosegold-300 mb-2">Snapshots</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white gold-glow-text mb-2">
+          Frames I'll Keep Forever 📸
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-400">Tap any Polaroid to view full-screen ✨</p>
+      </div>
+
+      <div id="polaroid-grid" class="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-7 items-center max-w-4xl mx-auto px-3 sm:px-2"></div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 6. "BEFORE 7TH SEM ENDS... 🌙" KEEPSAKE SECTION                     -->
+    <!-- =================================================================== -->
+    <section class="mb-20">
+      <div class="glass-card rounded-3xl p-6 sm:p-10 border-rosegold-300/45 gold-glow-box relative overflow-hidden">
+        <div class="absolute -top-20 -right-20 w-52 h-52 rounded-full bg-rosegold-300/10 blur-3xl pointer-events-none"></div>
+        <div class="absolute -bottom-20 -left-20 w-52 h-52 rounded-full bg-gold-300/10 blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 text-center max-w-xl mx-auto">
+          <p class="text-xs uppercase tracking-[0.26em] text-rosegold-300 mb-2">From The Heart</p>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white gold-glow-text mb-6">
+            Before 7th Sem Ends... 🌙
+          </h2>
+
+          <div class="space-y-4 text-sm sm:text-base text-slate-200/95 leading-relaxed font-light text-left sm:text-center mb-7">
+            <p>
+              In just a few months, 7th sem will wrap up and life will carry you toward all the bigger dreams waiting for you. I know college chapters eventually close, and I only wish for your happiness as you step into everything ahead.
+            </p>
+            <p>
+              While we still have these few precious months together, I simply hope you stay smiling and spend whatever moments you feel like spending with me—happily, at your own pace. Wherever you go next, every memory we've made will stay safe and warm with me forever.
+            </p>
+          </div>
+
+          <blockquote class="rounded-2xl bg-midnight-950/60 border-l-4 border-rosegold-300/80 px-5 py-5 text-left sm:text-center">
+            <p class="font-serif italic text-sm sm:text-base text-gold-200 leading-relaxed">
+              "Waqt ke saath yeh din bhi guzar jaayenge,<br />
+              Naye sheher aur naye sapne tumhe bulayenge,<br />
+              Par jo pal saath hans kar jiye hain humne,<br />
+              Woh yaadein bankar hamesha yahin muskurayengi. ♾️"
+            </p>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 7. INTERACTIVE 2027 WISHES CHECKLIST (5 Tappable Items)             -->
+    <!-- =================================================================== -->
+    <section class="mb-20">
+      <div class="glass-card rounded-3xl p-6 sm:p-8">
+        <div class="text-center mb-6">
+          <p class="text-xs uppercase tracking-[0.25em] text-rosegold-300 mb-1">Looking Ahead</p>
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-white gold-glow-text">
+            Our Little 2027 Wishes ✨
+          </h2>
+          <p class="text-xs text-slate-400 mt-1">Tap each wish to check it off with a sparkle ⭐</p>
+        </div>
+
+        <ul class="space-y-3" id="promises-list">
+          <li class="promise-item flex items-center gap-3.5 p-3.5 rounded-2xl bg-midnight-950/55 border border-gold-300/20 cursor-pointer transition hover:border-gold-300/50" role="checkbox" aria-checked="false" tabindex="0">
+            <span class="promise-check w-6 h-6 shrink-0 rounded-full border border-gold-300/45 flex items-center justify-center text-xs text-transparent transition">✨</span>
+            <span class="text-sm sm:text-base text-slate-100 font-light">Hit the gym &amp; finally stick to <em>"ab se pakka healthy khayenge"</em> (after one last brownie tub 😂)</span>
+          </li>
+          <li class="promise-item flex items-center gap-3.5 p-3.5 rounded-2xl bg-midnight-950/55 border border-gold-300/20 cursor-pointer transition hover:border-gold-300/50" role="checkbox" aria-checked="false" tabindex="0">
+            <span class="promise-check w-6 h-6 shrink-0 rounded-full border border-gold-300/45 flex items-center justify-center text-xs text-transparent transition">✨</span>
+            <span class="text-sm sm:text-base text-slate-100 font-light">More spontaneous scooty rides &amp; Sardarpura ravdne whenever we feel like escaping 🛵</span>
+          </li>
+          <li class="promise-item flex items-center gap-3.5 p-3.5 rounded-2xl bg-midnight-950/55 border border-gold-300/20 cursor-pointer transition hover:border-gold-300/50" role="checkbox" aria-checked="false" tabindex="0">
+            <span class="promise-check w-6 h-6 shrink-0 rounded-full border border-gold-300/45 flex items-center justify-center text-xs text-transparent transition">✨</span>
+            <span class="text-sm sm:text-base text-slate-100 font-light">Endless chai pe charcha &amp; laughing until our cheeks hurt ☕</span>
+          </li>
+          <li class="promise-item flex items-center gap-3.5 p-3.5 rounded-2xl bg-midnight-950/55 border border-gold-300/20 cursor-pointer transition hover:border-gold-300/50" role="checkbox" aria-checked="false" tabindex="0">
+            <span class="promise-check w-6 h-6 shrink-0 rounded-full border border-gold-300/45 flex items-center justify-center text-xs text-transparent transition">✨</span>
+            <span class="text-sm sm:text-base text-slate-100 font-light">Collect a hundred unforgettable memories in these precious months before 7th sem ends 🌙</span>
+          </li>
+          <li class="promise-item flex items-center gap-3.5 p-3.5 rounded-2xl bg-midnight-950/55 border border-gold-300/20 cursor-pointer transition hover:border-gold-300/50" role="checkbox" aria-checked="false" tabindex="0">
+            <span class="promise-check w-6 h-6 shrink-0 rounded-full border border-gold-300/45 flex items-center justify-center text-xs text-transparent transition">✨</span>
+            <span class="text-sm sm:text-base text-slate-100 font-light">Watch you step into your next chapter glowing, happy, and proud ✨</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- 8. GRAND FIREWORKS & GOLD CONFETTI FINALE                           -->
+    <!-- =================================================================== -->
+    <section class="mb-10">
+      <div class="glass-card rounded-3xl p-7 sm:p-10 text-center gold-glow-box border-gold-300/40 relative overflow-hidden">
+        <p class="text-xs uppercase tracking-[0.28em] text-rosegold-300 mb-3">A New Year Wish For You</p>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white gold-glow-text mb-4">
+          Here's to Your Brightest Year Yet, Chintudi ❣️
+        </h2>
+        <p class="text-xs sm:text-sm text-slate-300/90 max-w-md mx-auto mb-7 font-light">
+          Tap below to light up 2027 and open my final note for you ✨
+        </p>
+
+        <button
+          id="finale-btn"
+          type="button"
+          class="btn-shimmer px-8 py-4 rounded-full font-bold text-base sm:text-lg tracking-wide cursor-pointer"
+        >
+          Here's to 2027, Chintudi ♾️❣️
+        </button>
+
+        <!-- Unveiled smoothly when finale button is tapped -->
+        <div
+          id="final-letter-wrapper"
+          class="hidden mt-8 pt-7 border-t border-gold-300/25 text-sm sm:text-base text-slate-200/95 leading-relaxed space-y-4 max-w-xl mx-auto text-left sm:text-center font-light pop-in"
+        >
+          <p>
+            Happy New Year 2027, Chintudi. Thank you for every laugh, every scolding, every quiet conversation, and for being the warmest part of my days since March 2024.
+          </p>
+          <p>
+            Wherever 2027 and life after 7th sem take you, I hope every road treats you gently and keeps that smile shining bright. No matter how much time passes, you'll always have a friend quietly cheering for you from the heart.
+          </p>
+          <p class="font-hand text-3xl text-gold-300 pt-2">
+            Always your Ravdel ♾️❣️
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="text-center text-xs text-slate-400/80 pt-4">
+      Made with warmth by Faizal (your Ravdel) for Chetna (Chintudi) • March 2024 → ♾️
+    </footer>
+  </main>
+
+  <!-- ===================================================================== -->
+  <!-- SECRET EASTER EGG MODAL (Tapping the ♾️ Symbol)                       -->
+  <!-- ===================================================================== -->
+  <div
+    id="secret-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center px-5 bg-midnight-950/80 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="secret-modal-title"
+  >
+    <div class="glass-card rounded-3xl p-6 sm:p-8 max-w-sm w-full text-center border-rosegold-300/60 gold-glow-box pop-in">
+      <div class="text-4xl mb-3">♾️❣️</div>
+      <h3 id="secret-modal-title" class="font-serif text-2xl font-bold text-gold-300 mb-3">
+        A Quiet Note for Chintudi
+      </h3>
+      <p class="text-sm sm:text-base text-slate-100 leading-relaxed font-light mb-4">
+        I'm endlessly grateful for every smile, every laugh, and every quiet moment we've shared, Chintudi. You make ordinary days feel warm and bright just by being in them. Wherever life leads you, I'll always be cheering for your happiness.
+      </p>
+      <p class="font-hand text-2xl text-gold-300 mb-6">
+        Always your Ravdel ♾️❣️
+      </p>
+      <button
+        id="close-secret-btn"
+        type="button"
+        class="btn-shimmer px-6 py-2.5 rounded-full text-sm font-semibold cursor-pointer"
+      >
+        Keep smiling ✨
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- POLAROID TAP-TO-EXPAND LIGHTBOX MODAL                                 -->
+  <!-- ===================================================================== -->
+  <div
+    id="lightbox-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center p-4 sm:p-6 bg-midnight-950/90 backdrop-blur-md"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightbox-caption"
+  >
+    <div class="glass-card rounded-3xl p-4 sm:p-6 max-w-2xl w-full text-center border-gold-300/50 gold-glow-box pop-in relative">
+      <button
+        id="close-lightbox-btn"
+        type="button"
+        aria-label="Close photo view"
+        class="absolute top-3 right-3 z-10 w-10 h-10 rounded-full bg-midnight-950/85 border border-gold-300/45 text-gold-300 flex items-center justify-center text-lg hover:bg-midnight-800 transition cursor-pointer"
+      >
+        ✕
+      </button>
+
+      <div class="w-full max-h-[65vh] flex items-center justify-center overflow-hidden rounded-2xl bg-midnight-950/75 mb-4">
+        <img
+          id="lightbox-img"
+          src=""
+          alt=""
+          class="max-w-full max-h-[65vh] w-auto h-auto object-contain rounded-xl"
+        />
+      </div>
+
+      <span id="lightbox-subtag" class="inline-block text-[11px] uppercase tracking-[0.22em] text-rosegold-300 mb-1"></span>
+      <p id="lightbox-caption" class="font-hand text-2xl sm:text-3xl text-gold-200 leading-snug"></p>
+
+      <div class="studio-only mt-4">
+        <button
+          id="lightbox-replace-btn"
+          type="button"
+          class="px-4 py-2 rounded-full bg-midnight-900/80 border border-gold-300/40 text-gold-300 text-xs font-medium hover:bg-midnight-800 transition cursor-pointer"
+        >
+          📷 Replace Photo
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CUSTOMIZATION STUDIO MODAL (PHOTOS, MAAHI VE SONG & EXPORT)           -->
+  <!-- ===================================================================== -->
+  <div
+    id="studio-modal"
+    class="studio-only fixed inset-0 z-50 hidden items-center justify-center p-4 bg-midnight-950/88 backdrop-blur-md"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="studio-modal-title"
+  >
+    <div class="glass-card rounded-3xl p-5 sm:p-7 max-w-lg w-full border-gold-300/50 gold-glow-box pop-in relative max-h-[90vh] overflow-y-auto">
+      <button
+        id="close-studio-btn"
+        type="button"
+        aria-label="Close Studio"
+        class="absolute top-3.5 right-3.5 w-9 h-9 rounded-full bg-midnight-950/85 border border-gold-300/40 text-gold-300 flex items-center justify-center hover:bg-midnight-800 transition cursor-pointer"
+      >
+        ✕
+      </button>
+
+      <div class="text-center mb-6 pr-6">
+        <span class="text-[11px] uppercase tracking-[0.22em] text-rosegold-300">Gift Studio</span>
+        <h3 id="studio-modal-title" class="font-serif text-2xl font-bold text-gold-300 mt-1">
+          📷 Photos, 🎵 Song &amp; Export
+        </h3>
+        <p class="text-xs text-slate-300 mt-1.5 leading-relaxed">
+          Attach <strong>Maahi Ve</strong> and your 3 Polaroid photos below, then download one standalone HTML file for Chetna.
+        </p>
+      </div>
+
+      <!-- 1. Attach Maahi Ve Song -->
+      <div class="mb-6 p-4 rounded-2xl bg-midnight-950/65 border border-gold-300/25">
+        <div class="flex items-center justify-between gap-2 mb-3">
+          <h4 class="text-xs font-semibold uppercase tracking-widest text-gold-300">
+            1. Attach "Maahi Ve" Song 🎵
+          </h4>
+          <button
+            id="studio-pick-song-btn"
+            type="button"
+            class="px-3.5 py-1.5 rounded-full bg-gold-300/15 border border-gold-300/50 text-gold-200 text-xs font-medium hover:bg-gold-300/25 transition cursor-pointer"
+          >
+            🎵 Choose Audio
+          </button>
+        </div>
+
+        <div id="song-info-box" class="text-xs text-slate-300 mb-3">
+          No MP3 attached yet (playing Midnight Melody preview).
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2.5">
+          <label for="song-start-input" class="text-xs text-slate-300 flex items-center gap-2">
+            <span>Start At (seconds):</span>
+            <input
+              id="song-start-input"
+              type="number"
+              min="0"
+              step="1"
+              value="0"
+              class="w-20 px-2.5 py-1.5 rounded-lg bg-midnight-900 border border-gold-300/35 text-gold-200 text-xs focus:outline-none focus:border-gold-300"
+            />
+          </label>
+
+          <button
+            id="studio-test-song-btn"
+            type="button"
+            class="px-3 py-1.5 rounded-full bg-midnight-900 border border-gold-300/40 text-gold-200 text-xs font-medium hover:bg-midnight-800 transition cursor-pointer"
+          >
+            ▶ Test Play
+          </button>
+
+          <button
+            id="studio-remove-song-btn"
+            type="button"
+            class="hidden px-3 py-1.5 rounded-full bg-rose-500/15 border border-rose-400/40 text-rose-200 text-xs font-medium hover:bg-rose-500/25 transition cursor-pointer"
+          >
+            ✕ Remove
+          </button>
+        </div>
+      </div>
+
+      <!-- 2. Attach 3 Polaroid Photos -->
+      <div class="mb-6">
+        <h4 class="text-xs font-semibold uppercase tracking-widest text-gold-300 mb-3">
+          2. Attach Your 3 Polaroid Photos 📸
+        </h4>
+        <div id="photo-manager-list" class="space-y-2.5"></div>
+      </div>
+
+      <!-- 3. Download Standalone HTML -->
+      <div>
+        <button
+          id="export-html-btn"
+          type="button"
+          class="btn-shimmer w-full py-3.5 px-5 rounded-full font-bold text-sm tracking-wide cursor-pointer"
+        >
+          ⬇️ Download Final HTML (Photos &amp; Maahi Ve Embedded)
+        </button>
+        <p class="text-[11px] text-slate-400 text-center mt-2.5">
+          Saves as <strong class="text-gold-200">new-year-2027-chintudi.html</strong> with all Studio controls cleanly hidden.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CELEBRATION FINALE POPUP OVERLAY                                      -->
+  <!-- ===================================================================== -->
+  <div
+    id="celebration-modal"
+    class="fixed inset-0 z-50 hidden items-center justify-center px-5 bg-midnight-950/65 backdrop-blur-sm"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="celebration-modal-title"
+  >
+    <div class="glass-card rounded-3xl p-7 sm:p-9 max-w-md w-full text-center border-gold-300/70 gold-glow-box pop-in">
+      <div class="text-5xl mb-3">🎆🥂♾️</div>
+      <h3 id="celebration-modal-title" class="font-serif text-3xl sm:text-4xl font-bold text-gold-300 gold-glow-text mb-3 leading-tight">
+        Happy New Year 2027, Chintudi! ♾️❣️
+      </h3>
+      <p class="text-sm sm:text-base text-slate-100 font-light mb-6 leading-relaxed">
+        May 2027 wrap you in peace, endless laughter, and every single dream you're chasing. Always cheering for you ✨
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <button
+          id="more-fireworks-btn"
+          type="button"
+          class="btn-shimmer w-full sm:w-auto px-6 py-3 rounded-full text-sm font-bold cursor-pointer"
+        >
+          🎆 More Fireworks!
+        </button>
+        <button
+          id="close-celebration-btn"
+          type="button"
+          class="w-full sm:w-auto px-6 py-3 rounded-full bg-midnight-900/80 border border-gold-300/40 text-gold-300 text-sm font-medium hover:bg-midnight-800 transition cursor-pointer"
+        >
+          Read Final Note
+        </button>
+      </div>
+      <p class="text-[11px] text-slate-300/80 mt-4">Tip: Tap anywhere on the screen for extra fireworks!</p>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SINGLE SELF-CONTAINED JAVASCRIPT BLOCK                                -->
+  <!-- ===================================================================== -->
+  <script>
+    (function () {
+      "use strict";
+
+      /* -------------------------------------------------------------------
+       * SAFE LOCALSTORAGE HELPERS
+       * ------------------------------------------------------------------- */
+      function safeGetItem(key) {
+        try {
+          return window.localStorage.getItem(key);
+        } catch (e) {
+          return null;
+        }
+      }
+
+      function safeSetItem(key, value) {
+        try {
+          window.localStorage.setItem(key, value);
+        } catch (e) {}
+      }
+
+      function safeRemoveItem(key) {
+        try {
+          window.localStorage.removeItem(key);
+        } catch (e) {}
+      }
+
+      /* -------------------------------------------------------------------
+       * TOAST HELPER (No alert() used anywhere)
+       * ------------------------------------------------------------------- */
+      const toastBanner = document.getElementById("toast-banner");
+      let toastTimer = null;
+
+      function showToast(message) {
+        if (!toastBanner) return;
+        toastBanner.textContent = message;
+        toastBanner.classList.remove("hidden");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastBanner.classList.add("hidden");
+        }, 3200);
+      }
+
+      /* -------------------------------------------------------------------
+       * LOAD EMBEDDED MEDIA & STATE
+       * ------------------------------------------------------------------- */
+      const embeddedScriptEl = document.getElementById("embedded-media-data");
+      let embeddedData = {
+        isExported: false,
+        songDataUrl: "",
+        songFileName: "",
+        songStartTime: 0,
+        photos: ["", "", ""],
+      };
+
+      if (embeddedScriptEl && embeddedScriptEl.textContent) {
+        try {
+          const parsed = JSON.parse(embeddedScriptEl.textContent);
+          if (parsed && typeof parsed === "object") {
+            embeddedData = Object.assign(embeddedData, parsed);
+          }
+        } catch (e) {}
+      }
+
+      if (embeddedData.isExported) {
+        document.body.classList.add("is-exported");
+      }
+
+      const POLAROIDS = [
+        {
+          index: 0,
+          storageKey: "chintudi_2027_photo_0",
+          managerLabel: "1. Samarth Tea Stall",
+          subTag: "Samarth Tea Stall",
+          caption: "Where our very first photo happened ☕",
+          aspectClass: "aspect-[4/3]",
+          objectPosClass: "object-center",
+          icon: "☕📸",
+          dataUrl: (embeddedData.photos && embeddedData.photos[0]) || "",
+        },
+        {
+          index: 1,
+          storageKey: "chintudi_2027_photo_1",
+          managerLabel: "2. Always Proud of You",
+          subTag: "Always Proud of You",
+          caption: "That bright smile I'll always cheer for ✨",
+          aspectClass: "aspect-square",
+          objectPosClass: "object-[center_12%]",
+          icon: "🌟✨",
+          dataUrl: (embeddedData.photos && embeddedData.photos[1]) || "",
+        },
+        {
+          index: 2,
+          storageKey: "chintudi_2027_photo_2",
+          managerLabel: "3. Sunset Trek",
+          subTag: "Sunset Trek",
+          caption: "Golden skies & my favorite view 🌅",
+          aspectClass: "aspect-[4/5]",
+          objectPosClass: "object-[center_35%]",
+          icon: "🌅⛰️",
+          dataUrl: (embeddedData.photos && embeddedData.photos[2]) || "",
+        },
+      ];
+
+      // Restore photos from localStorage if not already embedded
+      POLAROIDS.forEach(function (item) {
+        if (!item.dataUrl) {
+          const saved = safeGetItem(item.storageKey);
+          if (saved) item.dataUrl = saved;
+        }
+      });
+
+      /* -------------------------------------------------------------------
+       * 1. SPLASH SCREEN REVEAL
+       * ------------------------------------------------------------------- */
+      const splashScreen = document.getElementById("splash-screen");
+      const enterBtn = document.getElementById("enter-btn");
+      const nowPlayingPill = document.getElementById("now-playing-pill");
+      const studioFab = document.getElementById("studio-fab");
+
+      if (enterBtn && splashScreen) {
+        enterBtn.addEventListener("click", function () {
+          startMusic(true);
+          splashScreen.classList.add("opacity-0", "pointer-events-none");
+          if (nowPlayingPill) {
+            nowPlayingPill.classList.remove("hidden");
+            nowPlayingPill.classList.add("flex");
+          }
+          if (studioFab && !embeddedData.isExported) {
+            studioFab.classList.remove("hidden");
+            studioFab.classList.add("flex");
+          }
+          setTimeout(function () {
+            splashScreen.style.display = "none";
+          }, 700);
+        });
+      }
+
+      /* -------------------------------------------------------------------
+       * 2. LIVE TICKING FRIENDSHIP COUNTER (Since 2024-03-01T00:00:00)
+       * ------------------------------------------------------------------- */
+      const startTimestamp = new Date("2024-03-01T00:00:00").getTime();
+      const cntYears = document.getElementById("cnt-years");
+      const cntDays = document.getElementById("cnt-days");
+      const cntHours = document.getElementById("cnt-hours");
+      const cntMinutes = document.getElementById("cnt-minutes");
+      const cntSeconds = document.getElementById("cnt-seconds");
+
+      function updateCounter() {
+        const now = Date.now();
+        let diff = Math.max(0, Math.floor((now - startTimestamp) / 1000));
+
+        const years = Math.floor(diff / (365.25 * 24 * 3600));
+        diff -= Math.floor(years * 365.25 * 24 * 3600);
+
+        const days = Math.floor(diff / (24 * 3600));
+        diff -= days * 24 * 3600;
+
+        const hours = Math.floor(diff / 3600);
+        diff -= hours * 3600;
+
+        const minutes = Math.floor(diff / 60);
+        const seconds = diff % 60;
+
+        if (cntYears) cntYears.textContent = String(years);
+        if (cntDays) cntDays.textContent = String(days);
+        if (cntHours) cntHours.textContent = String(hours).padStart(2, "0");
+        if (cntMinutes) cntMinutes.textContent = String(minutes).padStart(2, "0");
+        if (cntSeconds) cntSeconds.textContent = String(seconds).padStart(2, "0");
+      }
+
+      updateCounter();
+      setInterval(updateCounter, 1000);
+
+      /* -------------------------------------------------------------------
+       * 3. SECRET EASTER EGG MODAL
+       * ------------------------------------------------------------------- */
+      const secretModal = document.getElementById("secret-modal");
+      const easterEggBtn = document.getElementById("easter-egg-btn");
+      const closeSecretBtn = document.getElementById("close-secret-btn");
+
+      function closeSecretModal() {
+        if (!secretModal) return;
+        secretModal.classList.add("hidden");
+        secretModal.classList.remove("flex");
+      }
+
+      if (easterEggBtn && secretModal) {
+        easterEggBtn.addEventListener("click", function () {
+          secretModal.classList.remove("hidden");
+          secretModal.classList.add("flex");
+        });
+      }
+      if (closeSecretBtn) closeSecretBtn.addEventListener("click", closeSecretModal);
+      if (secretModal) {
+        secretModal.addEventListener("click", function (e) {
+          if (e.target === secretModal) closeSecretModal();
+        });
+      }
+
+      /* -------------------------------------------------------------------
+       * 4. SCROLL-LIT GLOWING TIMELINE
+       * ------------------------------------------------------------------- */
+      const timelineContainer = document.getElementById("timeline-container");
+      const timelineProgress = document.getElementById("timeline-progress");
+
+      function updateTimelineLine() {
+        if (!timelineContainer || !timelineProgress) return;
+        const rect = timelineContainer.getBoundingClientRect();
+        const startOffset = window.innerHeight * 0.65;
+        const progress = Math.min(1, Math.max(0.08, (startOffset - rect.top) / Math.max(1, rect.height)));
+        timelineProgress.style.height = (progress * 100).toFixed(1) + "%";
+      }
+
+      window.addEventListener("scroll", updateTimelineLine, { passive: true });
+      updateTimelineLine();
+
+      /* -------------------------------------------------------------------
+       * 5. 3D FLIP CARDS & 2027 WISHES CHECKLIST
+       * ------------------------------------------------------------------- */
+      document.querySelectorAll(".flip-card").forEach(function (card) {
+        function toggleFlip() {
+          card.classList.toggle("flipped");
+        }
+        card.addEventListener("click", toggleFlip);
+        card.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            toggleFlip();
+          }
+        });
+      });
+
+      document.querySelectorAll(".promise-item").forEach(function (item) {
+        function togglePromise() {
+          const isChecked = item.classList.toggle("checked");
+          item.setAttribute("aria-checked", String(isChecked));
+          const check = item.querySelector(".promise-check");
+          if (!check) return;
+          if (isChecked) {
+            check.classList.remove("text-transparent", "border-gold-300/45");
+            check.classList.add("bg-gold-300", "text-midnight-950", "border-gold-300", "font-bold");
+          } else {
+            check.classList.add("text-transparent", "border-gold-300/45");
+            check.classList.remove("bg-gold-300", "text-midnight-950", "border-gold-300", "font-bold");
+          }
+        }
+        item.addEventListener("click", togglePromise);
+        item.addEventListener("keydown", function (e) {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            togglePromise();
+          }
+        });
+      });
+
+      /* -------------------------------------------------------------------
+       * 6. AUDIO ENGINE (Maahi Ve MP3 + Fade-In + Web Audio Fallback)
+       * ------------------------------------------------------------------- */
+      const bgMusic = document.getElementById("bg-music");
+      const eqBars = document.getElementById("eq-bars");
+      const npTitle = document.getElementById("np-title");
+      const npStatus = document.getElementById("np-status");
+      const npToggleBtn = document.getElementById("np-toggle-btn");
+      const songFileInput = document.getElementById("song-file-input");
+      const songInfoBox = document.getElementById("song-info-box");
+      const songStartInput = document.getElementById("song-start-input");
+      const studioPickSongBtn = document.getElementById("studio-pick-song-btn");
+      const studioTestSongBtn = document.getElementById("studio-test-song-btn");
+      const studioRemoveSongBtn = document.getElementById("studio-remove-song-btn");
+
+      let audioCtx = null;
+      let isPlaying = false;
+      let usingRealSong = false;
+      let ambientInterval = null;
+      let fadeInterval = null;
+      let attachedSongSizeLabel = "";
+
+      if (songStartInput) {
+        songStartInput.value = String(Number(embeddedData.songStartTime) || 0);
+      }
+
+      const AMBIENT_CHORDS = [
+        [261.63, 329.63, 392.0, 493.88],
+        [220.0, 261.63, 329.63, 392.0],
+        [174.61, 220.0, 261.63, 329.63],
+        [196.0, 246.94, 293.66, 392.0],
+      ];
+      let chordIndex = 0;
+
+      function playAmbientChord(freqs) {
+        if (!audioCtx || !isPlaying || usingRealSong) return;
+        try {
+          const now = audioCtx.currentTime;
+          freqs.forEach(function (freq, i) {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = i % 2 === 0 ? "sine" : "triangle";
+            osc.frequency.setValueAtTime(freq, now + i * 0.09);
+            gain.gain.setValueAtTime(0.0001, now + i * 0.09);
+            gain.gain.exponentialRampToValueAtTime(0.022, now + i * 0.09 + 0.65);
+            gain.gain.exponentialRampToValueAtTime(0.0001, now + 3.6);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(now + i * 0.09);
+            osc.stop(now + 3.7);
+          });
+        } catch (e) {}
+      }
+
+      function startAmbientPreview() {
+        usingRealSong = false;
+        isPlaying = true;
+        updateNowPlayingUI();
+        try {
+          if (!audioCtx) {
+            const AudioCtx = window.AudioContext || window.webkitAudioContext;
+            if (AudioCtx) audioCtx = new AudioCtx();
+          }
+          if (audioCtx && audioCtx.state === "suspended") {
+            audioCtx.resume().catch(function () {});
+          }
+          playAmbientChord(AMBIENT_CHORDS[chordIndex % AMBIENT_CHORDS.length]);
+          chordIndex++;
+          if (!ambientInterval) {
+            ambientInterval = setInterval(function () {
+              if (isPlaying && !usingRealSong) {
+                playAmbientChord(AMBIENT_CHORDS[chordIndex % AMBIENT_CHORDS.length]);
+                chordIndex++;
+              }
+            }, 3400);
+          }
+        } catch (e) {}
+      }
+
+      function fadeInAudio(audioEl, targetVolume, durationMs) {
+        clearInterval(fadeInterval);
+        try {
+          audioEl.volume = 0.02;
+          const steps = 20;
+          const stepTime = durationMs / steps;
+          const volStep = (targetVolume - 0.02) / steps;
+          fadeInterval = setInterval(function () {
+            if (audioEl.volume + volStep >= targetVolume) {
+              audioEl.volume = targetVolume;
+              clearInterval(fadeInterval);
+            } else {
+              audioEl.volume += volStep;
+            }
+          }, stepTime);
+        } catch (e) {}
+      }
+
+      function updateNowPlayingUI() {
+        if (npTitle) {
+          npTitle.textContent = usingRealSong || embeddedData.songDataUrl ? "Maahi Ve" : "Midnight Melody";
+        }
+        if (isPlaying) {
+          if (eqBars) eqBars.classList.add("playing");
+          if (npToggleBtn) npToggleBtn.textContent = "⏸";
+          if (npStatus) npStatus.textContent = "Playing";
+          if (studioTestSongBtn) studioTestSongBtn.textContent = "⏸ Pause";
+        } else {
+          if (eqBars) eqBars.classList.remove("playing");
+          if (npToggleBtn) npToggleBtn.textContent = "▶";
+          if (npStatus) npStatus.textContent = "Paused";
+          if (studioTestSongBtn) studioTestSongBtn.textContent = "▶ Test Play";
+        }
+      }
+
+      function updateSongStudioUI() {
+        if (!songInfoBox) return;
+        if (embeddedData.songDataUrl) {
+          const name = embeddedData.songFileName || "Maahi Ve (Embedded Audio)";
+          const sizeText = attachedSongSizeLabel ? " (" + attachedSongSizeLabel + ")" : "";
+          songInfoBox.innerHTML = '<span class="text-emerald-300 font-medium">✓ Loaded:</span> ' + name + sizeText;
+          if (studioRemoveSongBtn) studioRemoveSongBtn.classList.remove("hidden");
+        } else {
+          songInfoBox.textContent = "No MP3 attached yet (playing Midnight Melody preview).";
+          if (studioRemoveSongBtn) studioRemoveSongBtn.classList.add("hidden");
+        }
+      }
+
+      function startMusic(jumpToStartTime) {
+        if (embeddedData.songDataUrl && bgMusic) {
+          if (bgMusic.getAttribute("data-loaded-src") !== embeddedData.songDataUrl) {
+            bgMusic.src = embeddedData.songDataUrl;
+            bgMusic.setAttribute("data-loaded-src", embeddedData.songDataUrl);
+          }
+          try {
+            const startSec = Math.max(0, Number(embeddedData.songStartTime) || 0);
+            if (jumpToStartTime || bgMusic.currentTime < 0.2) {
+              try {
+                bgMusic.currentTime = startSec;
+              } catch (e) {}
+            }
+            const playPromise = bgMusic.play();
+            if (playPromise && typeof playPromise.then === "function") {
+              playPromise
+                .then(function () {
+                  usingRealSong = true;
+                  isPlaying = true;
+                  fadeInAudio(bgMusic, 0.85, 1400);
+                  updateNowPlayingUI();
+                })
+                .catch(function () {
+                  startAmbientPreview();
+                });
+            } else {
+              usingRealSong = true;
+              isPlaying = true;
+              fadeInAudio(bgMusic, 0.85, 1400);
+              updateNowPlayingUI();
+            }
+            return;
+          } catch (e) {
+            startAmbientPreview();
+            return;
+          }
+        }
+        startAmbientPreview();
+      }
+
+      function pauseMusic() {
+        isPlaying = false;
+        clearInterval(fadeInterval);
+        if (bgMusic) {
+          try {
+            bgMusic.pause();
+          } catch (e) {}
+        }
+        updateNowPlayingUI();
+      }
+
+      if (npToggleBtn) {
+        npToggleBtn.addEventListener("click", function () {
+          if (isPlaying) pauseMusic();
+          else startMusic(false);
+        });
+      }
+
+      if (studioPickSongBtn && songFileInput) {
+        studioPickSongBtn.addEventListener("click", function () {
+          songFileInput.value = "";
+          songFileInput.click();
+        });
+      }
+
+      if (songFileInput) {
+        songFileInput.addEventListener("change", function (e) {
+          const file = e.target.files && e.target.files[0];
+          if (!file) return;
+          attachedSongSizeLabel = (file.size / (1024 * 1024)).toFixed(2) + " MB";
+          const reader = new FileReader();
+          reader.onload = function (ev) {
+            embeddedData.songDataUrl = ev.target.result;
+            embeddedData.songFileName = file.name;
+            if (bgMusic) {
+              bgMusic.src = embeddedData.songDataUrl;
+              bgMusic.setAttribute("data-loaded-src", embeddedData.songDataUrl);
+            }
+            updateSongStudioUI();
+            startMusic(true);
+            showToast('🎵 Loaded "' + file.name + '"!');
+          };
+          reader.onerror = function () {
+            showToast("Could not read that audio file.");
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      if (songStartInput) {
+        songStartInput.addEventListener("change", function () {
+          const val = Math.max(0, parseInt(songStartInput.value, 10) || 0);
+          songStartInput.value = String(val);
+          embeddedData.songStartTime = val;
+          if (usingRealSong && isPlaying && bgMusic) {
+            try {
+              bgMusic.currentTime = val;
+            } catch (e) {}
+          }
+        });
+      }
+
+      if (studioTestSongBtn) {
+        studioTestSongBtn.addEventListener("click", function () {
+          if (isPlaying) pauseMusic();
+          else startMusic(true);
+        });
+      }
+
+      if (studioRemoveSongBtn) {
+        studioRemoveSongBtn.addEventListener("click", function () {
+          pauseMusic();
+          embeddedData.songDataUrl = "";
+          embeddedData.songFileName = "";
+          attachedSongSizeLabel = "";
+          if (bgMusic) {
+            bgMusic.removeAttribute("src");
+            bgMusic.removeAttribute("data-loaded-src");
+          }
+          usingRealSong = false;
+          updateSongStudioUI();
+          updateNowPlayingUI();
+          showToast("Removed attached audio.");
+        });
+      }
+
+      updateSongStudioUI();
+
+      /* -------------------------------------------------------------------
+       * 7. POLAROID MEMORY WALL, CANVAS COMPRESSION & LIGHTBOX
+       * ------------------------------------------------------------------- */
+      const polaroidGrid = document.getElementById("polaroid-grid");
+      const photoFileInput = document.getElementById("photo-file-input");
+      const lightboxModal = document.getElementById("lightbox-modal");
+      const lightboxImg = document.getElementById("lightbox-img");
+      const lightboxCaption = document.getElementById("lightbox-caption");
+      const lightboxSubtag = document.getElementById("lightbox-subtag");
+      const closeLightboxBtn = document.getElementById("close-lightbox-btn");
+      const lightboxReplaceBtn = document.getElementById("lightbox-replace-btn");
+      const studioModal = document.getElementById("studio-modal");
+      const closeStudioBtn = document.getElementById("close-studio-btn");
+      const photoManagerList = document.getElementById("photo-manager-list");
+      const exportHtmlBtn = document.getElementById("export-html-btn");
+
+      let activeUploadIndex = null;
+      let activeLightboxIndex = null;
+
+      function compressImageFile(file) {
+        return new Promise(function (resolve, reject) {
+          const reader = new FileReader();
+          reader.onerror = reject;
+          reader.onload = function (e) {
+            const img = new Image();
+            img.onerror = reject;
+            img.onload = function () {
+              const maxDim = 1100;
+              let width = img.width;
+              let height = img.height;
+              if (width > maxDim || height > maxDim) {
+                if (width >= height) {
+                  height = Math.round((height * maxDim) / width);
+                  width = maxDim;
+                } else {
+                  width = Math.round((width * maxDim) / height);
+                  height = maxDim;
+                }
+              }
+              const canvas = document.createElement("canvas");
+              canvas.width = width;
+              canvas.height = height;
+              const ctx = canvas.getContext("2d");
+              ctx.drawImage(img, 0, 0, width, height);
+              resolve(canvas.toDataURL("image/jpeg", 0.82));
+            };
+            img.src = e.target.result;
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      function triggerPhotoUpload(idx) {
+        if (embeddedData.isExported || !photoFileInput) return;
+        activeUploadIndex = idx;
+        photoFileInput.value = "";
+        photoFileInput.click();
+      }
+
+      if (photoFileInput) {
+        photoFileInput.addEventListener("change", function (e) {
+          const file = e.target.files && e.target.files[0];
+          if (!file || activeUploadIndex === null) return;
+          const idx = activeUploadIndex;
+          compressImageFile(file)
+            .then(function (dataUrl) {
+              POLAROIDS[idx].dataUrl = dataUrl;
+              safeSetItem(POLAROIDS[idx].storageKey, dataUrl);
+              renderPolaroids();
+              renderPhotoManagerList();
+              if (activeLightboxIndex === idx && lightboxModal && !lightboxModal.classList.contains("hidden")) {
+                lightboxImg.src = dataUrl;
+              }
+              showToast("✨ Photo added to Polaroid!");
+            })
+            .catch(function () {
+              showToast("Could not read that image. Please try another photo.");
+            });
+        });
+      }
+
+      function openLightbox(idx) {
+        const item = POLAROIDS[idx];
+        if (!item || !item.dataUrl || !lightboxModal) return;
+        activeLightboxIndex = idx;
+        lightboxImg.src = item.dataUrl;
+        lightboxImg.alt = item.caption;
+        lightboxSubtag.textContent = item.subTag;
+        lightboxCaption.textContent = item.caption;
+        lightboxModal.classList.remove("hidden");
+        lightboxModal.classList.add("flex");
+      }
+
+      function closeLightbox() {
+        if (!lightboxModal) return;
+        lightboxModal.classList.add("hidden");
+        lightboxModal.classList.remove("flex");
+        activeLightboxIndex = null;
+      }
+
+      if (closeLightboxBtn) closeLightboxBtn.addEventListener("click", closeLightbox);
+      if (lightboxModal) {
+        lightboxModal.addEventListener("click", function (e) {
+          if (e.target === lightboxModal) closeLightbox();
+        });
+      }
+      if (lightboxReplaceBtn) {
+        lightboxReplaceBtn.addEventListener("click", function () {
+          if (activeLightboxIndex !== null) triggerPhotoUpload(activeLightboxIndex);
+        });
+      }
+
+      function renderPolaroids() {
+        if (!polaroidGrid) return;
+        polaroidGrid.innerHTML = "";
+        POLAROIDS.forEach(function (item, idx) {
+          const card = document.createElement("div");
+          card.className = "polaroid-card polaroid-tilt-" + idx + " w-full max-w-[320px] mx-auto";
+          card.setAttribute("role", "button");
+          card.setAttribute("tabindex", "0");
+          card.setAttribute("aria-label", "Polaroid: " + item.caption);
+
+          const frame = document.createElement("div");
+          frame.className = "w-full " + item.aspectClass + " overflow-hidden rounded-sm bg-midnight-950 relative";
+
+          if (item.dataUrl) {
+            const img = document.createElement("img");
+            img.src = item.dataUrl;
+            img.alt = item.caption;
+            img.className = "w-full h-full object-cover " + item.objectPosClass + " transition-transform duration-500";
+            frame.appendChild(img);
+          } else {
+            const placeholder = document.createElement("div");
+            placeholder.className =
+              "w-full h-full bg-gradient-to-br from-[#060a18] via-[#0b1126] to-[#101733] border border-gold-300/30 flex flex-col items-center justify-center p-4 text-center";
+            placeholder.innerHTML =
+              '<span class="text-4xl mb-2">' + item.icon + '</span>' +
+              '<span class="text-[11px] uppercase tracking-[0.2em] text-rosegold-300 mb-3">' + item.subTag + '</span>' +
+              '<span class="studio-only inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-gold-300/15 border border-gold-300/55 text-gold-200 text-xs font-medium shadow-md">📷 Tap to add photo</span>';
+            frame.appendChild(placeholder);
+          }
+
+          const captionWrap = document.createElement("div");
+          captionWrap.className = "mt-3 text-center px-1";
+          captionWrap.innerHTML =
+            '<span class="block text-[10px] uppercase tracking-[0.2em] text-slate-500 font-sans font-semibold mb-0.5">' + item.subTag + '</span>' +
+            '<p class="font-hand text-2xl text-slate-800 leading-snug">' + item.caption + '</p>';
+
+          card.appendChild(frame);
+          card.appendChild(captionWrap);
+
+          function handleCardAction() {
+            if (item.dataUrl) {
+              openLightbox(idx);
+            } else if (!embeddedData.isExported) {
+              triggerPhotoUpload(idx);
+            }
+          }
+
+          card.addEventListener("click", handleCardAction);
+          card.addEventListener("keydown", function (e) {
+            if (e.key === "Enter" || e.key === " ") {
+              e.preventDefault();
+              handleCardAction();
+            }
+          });
+
+          polaroidGrid.appendChild(card);
+        });
+      }
+
+      renderPolaroids();
+
+      /* -------------------------------------------------------------------
+       * 8. STUDIO MODAL & SAFE SELF-CONTAINED HTML EXPORT
+       * ------------------------------------------------------------------- */
+      function renderPhotoManagerList() {
+        if (!photoManagerList) return;
+        photoManagerList.innerHTML = "";
+        POLAROIDS.forEach(function (item, idx) {
+          const row = document.createElement("div");
+          row.className = "flex items-center gap-3 p-2.5 rounded-2xl bg-midnight-950/70 border border-gold-300/25";
+
+          const thumbWrap = document.createElement("div");
+          thumbWrap.className = "w-12 h-12 shrink-0 rounded-xl overflow-hidden bg-midnight-800 border border-gold-300/30 flex items-center justify-center";
+          if (item.dataUrl) {
+            const thumbImg = document.createElement("img");
+            thumbImg.src = item.dataUrl;
+            thumbImg.alt = item.managerLabel;
+            thumbImg.className = "w-full h-full object-cover";
+            thumbWrap.appendChild(thumbImg);
+          } else {
+            const span = document.createElement("span");
+            span.className = "text-lg";
+            span.textContent = item.icon.slice(0, 2);
+            thumbWrap.appendChild(span);
+          }
+
+          const info = document.createElement("div");
+          info.className = "flex-1 min-w-0";
+          info.innerHTML =
+            '<p class="text-xs sm:text-sm font-medium text-white truncate">' + item.managerLabel + '</p>' +
+            '<p class="text-[11px] ' + (item.dataUrl ? "text-emerald-300" : "text-rosegold-300/90") + ' mt-0.5">' +
+            (item.dataUrl ? "✓ Attached & ready" : "Not attached yet") +
+            "</p>";
+
+          const btnGroup = document.createElement("div");
+          btnGroup.className = "flex items-center gap-1.5 shrink-0";
+
+          const addBtn = document.createElement("button");
+          addBtn.type = "button";
+          addBtn.className = "px-3 py-1.5 rounded-full bg-gold-300/15 border border-gold-300/50 text-gold-200 text-xs font-medium hover:bg-gold-300/25 transition cursor-pointer";
+          addBtn.textContent = item.dataUrl ? "Replace" : "Add";
+          addBtn.addEventListener("click", function () {
+            triggerPhotoUpload(idx);
+          });
+          btnGroup.appendChild(addBtn);
+
+          if (item.dataUrl) {
+            const clearBtn = document.createElement("button");
+            clearBtn.type = "button";
+            clearBtn.className = "px-2.5 py-1.5 rounded-full bg-rose-500/15 border border-rose-400/40 text-rose-200 text-xs font-medium hover:bg-rose-500/25 transition cursor-pointer";
+            clearBtn.textContent = "Clear";
+            clearBtn.addEventListener("click", function () {
+              POLAROIDS[idx].dataUrl = "";
+              safeRemoveItem(POLAROIDS[idx].storageKey);
+              renderPolaroids();
+              renderPhotoManagerList();
+              showToast("Cleared photo slot.");
+            });
+            btnGroup.appendChild(clearBtn);
+          }
+
+          row.appendChild(thumbWrap);
+          row.appendChild(info);
+          row.appendChild(btnGroup);
+          photoManagerList.appendChild(row);
+        });
+      }
+
+      function openStudio() {
+        if (!studioModal) return;
+        updateSongStudioUI();
+        renderPhotoManagerList();
+        studioModal.classList.remove("hidden");
+        studioModal.classList.add("flex");
+      }
+
+      function closeStudio() {
+        if (!studioModal) return;
+        studioModal.classList.add("hidden");
+        studioModal.classList.remove("flex");
+      }
+
+      if (studioFab) studioFab.addEventListener("click", openStudio);
+      if (closeStudioBtn) closeStudioBtn.addEventListener("click", closeStudio);
+      if (studioModal) {
+        studioModal.addEventListener("click", function (e) {
+          if (e.target === studioModal) closeStudio();
+        });
+      }
+
+      // Clean DOM-clone export (No regexes, no raw closing script tags in JS strings)
+      if (exportHtmlBtn) {
+        exportHtmlBtn.addEventListener("click", function () {
+          try {
+            const clone = document.documentElement.cloneNode(true);
+            const cloneBody = clone.querySelector("body");
+            if (cloneBody) cloneBody.classList.add("is-exported");
+
+            // Reset splash screen so recipient sees the Midnight Reveal first
+            const cloneSplash = clone.querySelector("#splash-screen");
+            if (cloneSplash) {
+              cloneSplash.classList.remove("opacity-0", "pointer-events-none");
+              cloneSplash.removeAttribute("style");
+            }
+
+            // Hide transient modals & floating pill until recipient taps Enter
+            ["#studio-modal", "#lightbox-modal", "#secret-modal", "#celebration-modal", "#now-playing-pill", "#toast-banner", "#final-letter-wrapper"].forEach(function (sel) {
+              const el = clone.querySelector(sel);
+              if (el) {
+                el.classList.add("hidden");
+                el.classList.remove("flex");
+              }
+            });
+
+            // Remove studio-only elements from exported file
+            clone.querySelectorAll(".studio-only").forEach(function (el) {
+              el.remove();
+            });
+
+            // Embed uploaded photos & Maahi Ve song into JSON script element
+            const cloneDataEl = clone.querySelector("#embedded-media-data");
+            if (cloneDataEl) {
+              const payload = {
+                isExported: true,
+                songDataUrl: embeddedData.songDataUrl || "",
+                songFileName: embeddedData.songFileName || "",
+                songStartTime: Math.max(0, Number(embeddedData.songStartTime) || 0),
+                photos: POLAROIDS.map(function (p) { return p.dataUrl || ""; }),
+              };
+              cloneDataEl.textContent = JSON.stringify(payload);
+            }
+
+            const finalHtml = "<!DOCTYPE html>\n" + clone.outerHTML;
+            const blob = new Blob([finalHtml], { type: "text/html;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "new-year-2027-chintudi.html";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            setTimeout(function () {
+              URL.revokeObjectURL(url);
+            }, 1500);
+            showToast("⬇️ Downloaded new-year-2027-chintudi.html!");
+          } catch (e) {
+            showToast("Export failed. Please try again.");
+          }
+        });
+      }
+
+      /* -------------------------------------------------------------------
+       * 9. TWINKLING STARFIELD CANVAS (Wrapped in try/catch)
+       * ------------------------------------------------------------------- */
+      try {
+        const starCanvas = document.getElementById("starfield-canvas");
+        const starCtx = starCanvas && starCanvas.getContext("2d");
+        let stars = [];
+
+        function resizeStarCanvas() {
+          if (!starCanvas) return;
+          starCanvas.width = window.innerWidth;
+          starCanvas.height = window.innerHeight;
+          const count = Math.min(120, Math.floor((starCanvas.width * starCanvas.height) / 9500));
+          stars = Array.from({ length: count }, function () {
+            return {
+              x: Math.random() * starCanvas.width,
+              y: Math.random() * starCanvas.height,
+              r: Math.random() * 1.6 + 0.4,
+              alpha: Math.random(),
+              speed: Math.random() * 0.014 + 0.004,
+              tone: Math.random(),
+            };
+          });
+        }
+
+        function animateStars() {
+          if (!starCtx || !starCanvas) return;
+          starCtx.clearRect(0, 0, starCanvas.width, starCanvas.height);
+          for (let i = 0; i < stars.length; i++) {
+            const s = stars[i];
+            s.alpha += s.speed;
+            if (s.alpha >= 1 || s.alpha <= 0.15) s.speed *= -1;
+            starCtx.beginPath();
+            starCtx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+            if (s.tone > 0.78) {
+              starCtx.fillStyle = "rgba(245, 208, 118, " + s.alpha + ")";
+            } else if (s.tone > 0.62) {
+              starCtx.fillStyle = "rgba(232, 168, 180, " + (s.alpha * 0.9) + ")";
+            } else {
+              starCtx.fillStyle = "rgba(255, 255, 255, " + (s.alpha * 0.85) + ")";
+            }
+            starCtx.fill();
+          }
+          requestAnimationFrame(animateStars);
+        }
+
+        if (starCanvas && starCtx) {
+          window.addEventListener("resize", resizeStarCanvas);
+          resizeStarCanvas();
+          animateStars();
+        }
+      } catch (e) {}
+
+      /* -------------------------------------------------------------------
+       * 10. GRAND FIREWORKS & CONFETTI FINALE (Wrapped in try/catch)
+       * ------------------------------------------------------------------- */
+      const fwCanvas = document.getElementById("fireworks-canvas");
+      const fwCtx = fwCanvas && fwCanvas.getContext("2d");
+      let particles = [];
+      let celebrationActive = false;
+      const FW_COLORS = ["#f5d076", "#e5b84b", "#e8a8b4", "#ffffff", "#fde68a", "#93c5fd"];
+
+      function resizeFwCanvas() {
+        if (!fwCanvas) return;
+        fwCanvas.width = window.innerWidth;
+        fwCanvas.height = window.innerHeight;
+      }
+
+      function createFireworkBurst(x, y, count) {
+        const total = count || 52;
+        for (let i = 0; i < total; i++) {
+          const angle = (Math.PI * 2 * i) / total + (Math.random() - 0.5) * 0.2;
+          const speed = Math.random() * 5.2 + 1.8;
+          particles.push({
+            x: x,
+            y: y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            alpha: 1,
+            decay: Math.random() * 0.015 + 0.011,
+            color: FW_COLORS[Math.floor(Math.random() * FW_COLORS.length)],
+            size: Math.random() * 2.8 + 1.4,
+            isConfetti: Math.random() > 0.65,
+            rotation: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 0.2,
+          });
+        }
+      }
+
+      function launchFireworksSalvo() {
+        if (!fwCanvas) return;
+        const w = fwCanvas.width;
+        const h = fwCanvas.height;
+        for (let i = 0; i < 7; i++) {
+          setTimeout(function () {
+            createFireworkBurst(
+              w * (0.15 + Math.random() * 0.7),
+              h * (0.14 + Math.random() * 0.44),
+              56
+            );
+          }, i * 280);
+        }
+      }
+
+      try {
+        if (fwCanvas && fwCtx) {
+          window.addEventListener("resize", resizeFwCanvas);
+          resizeFwCanvas();
+
+          (function animateFireworks() {
+            fwCtx.globalCompositeOperation = "destination-out";
+            fwCtx.fillStyle = "rgba(0, 0, 0, 0.18)";
+            fwCtx.fillRect(0, 0, fwCanvas.width, fwCanvas.height);
+            fwCtx.globalCompositeOperation = "lighter";
+
+            for (let i = particles.length - 1; i >= 0; i--) {
+              const p = particles[i];
+              p.x += p.vx;
+              p.y += p.vy;
+              p.vy += 0.065;
+              p.vx *= 0.985;
+              p.alpha -= p.decay;
+
+              if (p.alpha <= 0) {
+                particles.splice(i, 1);
+                continue;
+              }
+
+              fwCtx.save();
+              fwCtx.globalAlpha = p.alpha;
+              fwCtx.fillStyle = p.color;
+              if (p.isConfetti) {
+                fwCtx.translate(p.x, p.y);
+                p.rotation += p.rotSpeed;
+                fwCtx.rotate(p.rotation);
+                fwCtx.fillRect(-p.size, -p.size / 2, p.size * 2.2, p.size);
+              } else {
+                fwCtx.beginPath();
+                fwCtx.arc(p.x, p.y, p.size, 0, Math.PI * 2);
+                fwCtx.fill();
+              }
+              fwCtx.restore();
+            }
+            requestAnimationFrame(animateFireworks);
+          })();
+        }
+      } catch (e) {}
+
+      const finaleBtn = document.getElementById("finale-btn");
+      const celebrationModal = document.getElementById("celebration-modal");
+      const finalLetterWrapper = document.getElementById("final-letter-wrapper");
+      const moreFireworksBtn = document.getElementById("more-fireworks-btn");
+      const closeCelebrationBtn = document.getElementById("close-celebration-btn");
+
+      if (finaleBtn) {
+        finaleBtn.addEventListener("click", function () {
+          celebrationActive = true;
+          launchFireworksSalvo();
+          if (finalLetterWrapper) finalLetterWrapper.classList.remove("hidden");
+          if (celebrationModal) {
+            celebrationModal.classList.remove("hidden");
+            celebrationModal.classList.add("flex");
+          }
+          showToast("🎆 Happy New Year 2027, Chintudi! ♾️❣️");
+        });
+      }
+
+      if (moreFireworksBtn) {
+        moreFireworksBtn.addEventListener("click", function (e) {
+          e.stopPropagation();
+          launchFireworksSalvo();
+        });
+      }
+
+      if (closeCelebrationBtn && celebrationModal) {
+        closeCelebrationBtn.addEventListener("click", function () {
+          celebrationModal.classList.add("hidden");
+          celebrationModal.classList.remove("flex");
+        });
+      }
+
+      if (celebrationModal) {
+        celebrationModal.addEventListener("click", function (e) {
+          if (e.target === celebrationModal) {
+            celebrationModal.classList.add("hidden");
+            celebrationModal.classList.remove("flex");
+          }
+        });
+      }
+
+      document.addEventListener("click", function (e) {
+        if (!celebrationActive) return;
+        if (e.target.closest("button, .flip-card, .polaroid-card, .promise-item")) return;
+        createFireworkBurst(e.clientX, e.clientY, 44);
+      });
+    })();
+  </script>
+</body>
+</html>
